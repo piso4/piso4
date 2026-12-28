@@ -11,10 +11,13 @@ new readme incoming . ^_^
       border
         <br/>gif graphic nya ~~~
         <br/>name graphic
-        <p align=center><details><summary>about me nya</summary>placeholder</details></p>
-      <p align=center><details><summary>nominations</summary>placeholder</details></p>
+        <div align=center><details><summary>about me .</summary><sub>loki , coy , or alex .<br/>he , they ღ any terms , masc pref<br/>chronic ghoster tendency to isolate .<br/>low empathy low battery minor <br/> basic dni read links byi anti-harrassment <br/> fictkin and yume "doubles" iwec or dni
+        </sub></details></div>
+      <div align=center><details><summary>nominations</summary>
+        
+[@ponytowncosplayers](https://github.com/ponytowncosplayers) [@pt-everypony](https://github.com/pt-everypony)</details></div>
       <br/>link 1  link 2  link 3
-      <br/>border </p>
+      <br/><div align=center>border</div> </p>
     </td>
   </tr>
 </table></div>
