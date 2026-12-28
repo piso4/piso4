@@ -8,7 +8,7 @@ new readme incoming . ^_^
   <tr>
     <td>
       <div align=center>
-      <img width="350" height="auto" alt="ezgif com-gif-maker (23)" src="https://github.com/user-attachments/assets/302edbc3-de19-4797-b5d0-2eeb95f98bdf" /> </div>
+      <img width="350" height="auto" alt="ezgif com-gif-maker (25)" src="https://github.com/user-attachments/assets/fb0f6b1c-01b3-40e9-b7d3-574986997c35" /> </div>
         <br/>gif graphic nya ~~~
         <br/>name graphic
         <div align=center><details><summary>about me .</summary><sub>loki , coy , or alex .<br/>he , they ღ any terms , masc pref<br/>chronic ghoster tendency to isolate .<br/>low empathy low battery minor <br/> basic dni read links byi anti-harrassment <br/> fictkin and yume "doubles" iwec or dni
@@ -17,7 +17,7 @@ new readme incoming . ^_^
         
 <sub>[@ponytowncosplayers](https://github.com/ponytowncosplayers) [@pt-everypony](https://github.com/pt-everypony)</sub></details></div>
       <br/>link 1  link 2  link 3
-      <br/><div align=center>border</div> </p>
+      <br/><div align=center><img width="350" height="auto" alt="ezgif com-gif-maker (26)" src="https://github.com/user-attachments/assets/3e35d172-37c7-4173-a2fd-ee8a9ca901e4" /></div> </p>
     </td>
   </tr>
 </table></div>
