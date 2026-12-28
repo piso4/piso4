@@ -15,7 +15,7 @@ new readme incoming . ^_^
         </sub></details></div>
       <div align=center><details><summary>nominations</summary>
         
-[@ponytowncosplayers](https://github.com/ponytowncosplayers) [@pt-everypony](https://github.com/pt-everypony)</details></div>
+<sub>[@ponytowncosplayers](https://github.com/ponytowncosplayers) [@pt-everypony](https://github.com/pt-everypony)</sub></details></div>
       <br/>link 1  link 2  link 3
       <br/><div align=center>border</div> </p>
     </td>
