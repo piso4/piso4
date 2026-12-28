@@ -2,7 +2,7 @@ new readme incoming . ^_^
 <div align=center><table>
   <tr>
     <td>
-      <p align=center>view count moe ~~</p>
+      <a href="https://hits.sh/github.com/piso4/hits/"><img alt="Hits" src="https://hits.sh/github.com/piso4/hits.svg?style=plastic&label=friends%20!%20(%EF%BD%A1%C2%B7%20%E2%A9%8A%20%C2%B7%EF%BD%A1)&color=e9f484&labelColor=431b01"/></a>
     </td>
   </tr>
   <tr>
