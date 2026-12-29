@@ -2,7 +2,9 @@
 <div align=center><table>
   <tr>
     <td>
-      <div align=center><a href="https://hits.sh/github.com/piso4/hits/"><img alt="Hits" src="https://hits.sh/github.com/piso4/hits.svg?style=plastic&label=friends%20!%20(%EF%BD%A1%C2%B7%20%E2%A9%8A%20%C2%B7%EF%BD%A1)&color=e9f484&labelColor=431b01"/></a></div>
+      <div align=center><img width="26" height="21" alt="ezgif com-rotate" src="https://github.com/user-attachments/assets/e8ca8bfe-0701-45e2-bbc8-f01fefa90414" />
+<a href="https://hits.sh/github.com/piso4/hits/"><img alt="Hits" src="https://hits.sh/github.com/piso4/hits.svg?style=plastic&label=friends%20!%20(%EF%BD%A1%C2%B7%20%E2%A9%8A%20%C2%B7%EF%BD%A1)&color=e9f484&labelColor=431b01"/></a> <img width="26" height="21" alt="ezgif com-gif-maker (29)" src="https://github.com/user-attachments/assets/23c37675-1c3b-475d-aa35-6ef805e504bb" />
+</div>
     </td>
   </tr>
   <tr>
