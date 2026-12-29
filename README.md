@@ -27,9 +27,6 @@
 
 <div align=center>
   
-<sub>$\color{rgb(163,163,163)}{\textsf{art credit .}}$</sub></div>
-<div align=center>
-  
-<sub>$\color{rgb(163,163,163)}{\textsf{all graphics are made by me}}$</sub></div><div align=center>
+<sub>$\color{rgb(163,163,163)}{\textsf{all graphics are by me .}}$<br/>$\color{rgb(163,163,163)}{\textsf{art credit .}}$</sub></div>
   
   <sub>[1](https://www.tiktok.com/@_goblinshark)</sub></div>
