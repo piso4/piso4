@@ -17,7 +17,7 @@
         </sub></details></div>
       <div align=center><details><summary><sub>$\color{rgb(110,187,17)}{\textsf{pt}}$ $\color{rgb(249,245,139)}{\textsf{awards}}$</sub></summary>
         
-<sub>[@ponytowncosplayers](https://github.com/ponytowncosplayers) [@pt-everypony](https://github.com/pt-everypony) [@pt-fandom](https://github.com/pt-fandom)</sub></details></div>
+<sub>[@ponytowncosplayers](https://github.com/ponytowncosplayers) [@pt-everypony](https://github.com/pt-everypony) [@pt-fandom](https://github.com/pt-fandom)<br/><sub>$\color{rgb(163,163,163)}{\textsf{pt 's coy .}}$</sub></details></div>
       <div align=center><sub>[<img width="auto" height="18" alt="Untitled199_20261228205317" src="https://github.com/user-attachments/assets/3669742c-ea0b-443d-9986-8d3a9c288475" />](https://fluffle.cc/Iaufeyson)    [<img width="auto" height="18" alt="Untitled199_20261228205332" src="https://github.com/user-attachments/assets/c0e09520-e408-4133-bb03-cb83432632eb" />](https://pronouns.cc/Iaufeyson)   [<img width="auto" height="18" alt="Untitled199_20261228205348" src="https://github.com/user-attachments/assets/494255fe-d48e-43ac-9da5-47296c471536" />](https://hamilburr.straw.page)</sub></div>
       <br/><div align=center><img width="350" height="auto" alt="ezgif com-gif-maker (26)" src="https://github.com/user-attachments/assets/3e35d172-37c7-4173-a2fd-ee8a9ca901e4" /></div> </p>
     </td>
