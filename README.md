@@ -30,4 +30,4 @@
 <sub>$\color{rgb(163,163,163)}{\textsf{art credit .}}$</sub></div>
 <div align=center>
   
-  <sub>[1](www.tiktok.com/@_goblinshark)</sub></div>
+  <sub>[1](https://www.tiktok.com/@_goblinshark)</sub></div>
