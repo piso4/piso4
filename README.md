@@ -16,7 +16,7 @@
       <div align=center><details><summary><sub>$\color{rgb(110,187,17)}{\textsf{pt}}$ $\color{rgb(249,245,139)}{\textsf{awards}}$</sub></summary>
         
 <sub>[@ponytowncosplayers](https://github.com/ponytowncosplayers) [@pt-everypony](https://github.com/pt-everypony)</sub></details></div>
-      <div align=center><sub>link 1  link 2  link 3</sub></div>
+      <div align=center><sub>fluffle.cc    prns.cc   strawpage</sub></div>
       <br/><div align=center><img width="350" height="auto" alt="ezgif com-gif-maker (26)" src="https://github.com/user-attachments/assets/3e35d172-37c7-4173-a2fd-ee8a9ca901e4" /></div> </p>
     </td>
   </tr>
